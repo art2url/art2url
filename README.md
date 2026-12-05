@@ -30,9 +30,9 @@ Self-hosted RAG environment on **Qdrant, Ollama, and n8n** with a quote-grounded
 Unattended multi-workflow system: scheduled ingestion, LLM classification and document generation across Google Workspace, with cost-aware routing over two model tiers and a human-in-the-loop approval gate.
 `n8n` `LLM APIs` `Google Sheets` `Google Docs` `REST APIs`
 
-### AI Customer Assistant
-Telegram assistant for a retail client: conversation memory and prompt-driven categorization on local LLM inference. Built, deployed and handed over in full to the owner.
-`AI Agents` `Telegram` `n8n` `Ollama` `Docker`
+### AI Shop Assistant
+Telegram sales assistant for a streetwear shop. An n8n agent on a local LLM (Ollama) checks products, prices and stock in PostgreSQL through SQL tools, keeps per-user memory, helps with sizing and hands off to a manager when the data has no answer.
+`AI Agents` `n8n` `Ollama` `PostgreSQL` `Telegram`
 
 ---
 
